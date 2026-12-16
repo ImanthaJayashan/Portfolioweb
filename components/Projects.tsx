@@ -4,6 +4,13 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 
 const projects = [
+
+  {
+    image: "https://www.usnews.com/dims4/USNEWS/edfa8de/2147483647/crop/2000x1313+0+0/resize/640x420/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2F8c%2F25%2F787e29fe48da91350b02fc5cc539%2F190219-computersystemsadministrator-stock.jpg",
+    title: "Enterprise System Administration & Network Infrastructure",
+    desc: "Built a virtualized enterprise IT infrastructure using Windows Server 2022, Windows 10, and pfSense. Configured Active Directory, DNS, DHCP, Group Policy, user and group management, network security, SMB file permissions, firewall rules, and Windows Server Backup. Implemented Ubuntu Server monitoring with Prometheus and tested network connectivity and services in VMware.",
+    techs: ["Windows Server 2022", "Active Directory", "DNS", "DHCP", "Group Policy", "PowerShell", "pfSense", "Ubuntu Server", "Prometheus", "VMware Workstation"],
+  },
   {
     image: "https://images.ctfassets.net/yewqr8zk7e5s/FMLovx23MGZdJmXv1jmpK/b7374fcb9b2c9aec0c7f7c54d667bac3/What_are_Industrial_Control_Systems__ICS_?w=1024&q=80&fm=jpg",
     title: "Industrial Control System (ICS) Cybersecurity Monitoring & Threat Detection Lab",
